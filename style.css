@@ -1,0 +1,22 @@
+* {box-sizing:border-box}
+html {background:#10262b;color:#effaf8;font:16px system-ui}
+body {margin:auto;max-width:38rem;height:100vh;height:100dvh;padding:calc(14px + env(safe-area-inset-top)) 14px calc(10px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:12px}
+header,nav {display:flex;align-items:center;justify-content:space-between;gap:6px}
+strong {font-size:24px}
+button,textarea {background:#1c3b42;color:inherit;border:1px solid #477077;border-radius:16px;padding:12px;font:inherit}
+button {touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+select {min-width:0;max-width:35%;height:44px;background:#1c3b42;color:inherit;border:1px solid #477077;border-radius:12px;font:inherit}
+#preview {font-style:italic;color:#87ecd2;overflow-wrap:anywhere;max-height:3em;overflow:auto}
+#preview:empty {display:none}
+nav button {flex:1;min-width:0;font-size:23px;padding:12px 0}
+span,button::after {display:block;font:bold 12px system-ui;margin-top:6px}
+button[aria-pressed=false]::after {content:"OFF";color:#adcacb}
+button[aria-pressed=true] {background:#87ecd2;color:#10262b}
+button[aria-pressed=true]::after {content:"ON"}
+#log {flex:1;overflow:auto;min-height:0}
+p {margin:8px 0;padding:12px;border-radius:16px;background:#224048;max-width:90%;width:fit-content;overflow-wrap:anywhere;white-space:pre-wrap}
+p.you {margin-left:auto;background:#175c53}
+textarea {resize:none}
+#status,footer {font-size:13px;color:#bedbd9;overflow-wrap:anywhere}
+footer {text-align:center}
+@media(max-height:500px){body{gap:4px;padding-block:4px} textarea{height:52px} nav button{padding:3px} footer{display:none}}
