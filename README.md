@@ -1,4 +1,4 @@
-# pygdo-iOS
+# pygdo-ios
 
 Mira’s iPhone web client uses the PyGDO Android bridge. It needs no Apple account.
 All four switches start off: Mic for foreground dictation, Auto Send for final
@@ -14,4 +14,4 @@ Serve only index.html, style.css, app.js and app.webmanifest in one directory on
 
 In Safari add to Home Screen, launch there and then tap Connect (creates a new device account, not an Apple account). Clearing site data loses the credential but does not revoke it. Use a disposable test identity. Messages go to the server; speech recognition may use an online service. No background listening. If recognition is unavailable use keyboard dictation. Hold Auto send for 600 ms to send manually. Auto send only triggers on finalized voice input and includes existing draft text. Editing cancels the timer.
 
-Run python3 test_web.py with Python Playwright and Chromium for the isolated mock test. Before release check actual iPhone Safari and standalone mode for microphone consent, end-of-speech timing, synthesized audio, radio HLS, interruptions and screen locking. iOS may restrict concurrent audio or ignore volume changes. No full Android settings, persistent history or existing-account linking in this pilot.
+Run python3 check_web.py with Python Playwright and Chromium for the isolated mock test. Before release check actual iPhone Safari and standalone mode for microphone consent, end-of-speech timing, synthesized audio, radio HLS, interruptions and screen locking. ios may restrict concurrent audio or ignore volume changes. No full Android settings, persistent history or existing-account linking in this pilot.
