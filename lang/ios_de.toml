@@ -1,0 +1,3 @@
+module_ios = "iOS WebApp"
+link_ios_webapp = "iOS WebApp"
+ios_show_link = "iOS WebApp im rechten Menü anzeigen"
